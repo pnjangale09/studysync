@@ -1,0 +1,21 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>StudySync — Login</title><link rel="stylesheet" href="css/style.css" /></head>
+<body>
+  <div class="auth-box">
+    <h1>📚 StudySync</h1>
+    <p class="sub" id="subtitle">Find your study partners</p>
+    <div id="errorBox"></div>
+    <div id="signupFields" style="display:none">
+      <input id="name" placeholder="Full name" />
+      <input id="major" placeholder="Your major (e.g. CS, ECE)" />
+    </div>
+    <input id="email" placeholder="Email" type="email" />
+    <input id="password" placeholder="Password" type="password" />
+    <button class="btn-primary" id="submitBtn">Login</button>
+    <span class="link-btn" id="toggleMode">New here? Sign up</span>
+  </div>
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

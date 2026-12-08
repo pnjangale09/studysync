@@ -1,0 +1,29 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><title>StudySync — Host Session</title><link rel="stylesheet" href="css/style.css" /></head>
+<body>
+  <nav class="navbar" id="navbar"></nav>
+  <div class="container" style="max-width:700px">
+    <h1 style="font-size:24px; margin-bottom:16px;">Host a Study Session</h1>
+    <div id="errorBox"></div>
+    <div style="background:white; padding:26px; border-radius:14px; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+      <input id="title" placeholder="Session title (e.g. Calculus II Midterm Prep)" />
+      <textarea id="description" placeholder="What will you cover? What to bring?" rows="4"></textarea>
+      <select id="subject">
+        <option>Math</option>
+        <option>Physics</option>
+        <option>Computer Science</option>
+        <option>Electronics</option>
+        <option>Mechanical</option>
+        <option>General</option>
+      </select>
+      <input id="location" placeholder="Location (e.g. Library Room 204)" />
+      <input id="date" type="date" />
+      <input id="time" type="time" />
+      <button class="btn-primary" id="submitBtn">Publish Session</button>
+    </div>
+  </div>
+  <script src="js/storage.js"></script>
+  <script src="js/create.js"></script>
+</body>
+</html>
